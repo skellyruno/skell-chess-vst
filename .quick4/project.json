@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "repository": "skellyruno/skell-chess-vst",
+  "quick4_commit": "e805e0724ac71ddf58d048eaf4817a8f5660dc99",
+  "inspected_commit": "b21fe68482af69af0d1ca8bfa47e20f6bdd34518",
+  "inspected_cmake_blob": "6e0a7548f287d65baa827dfa40eb989b53e879df",
+  "mode": "adapter-needed",
+  "profile": null,
+  "target": null,
+  "option": null,
+  "juce_tag": "8.0.12",
+  "verification": "preflight-only; native renderer and exact-revision checks required"
+}
