@@ -25,6 +25,10 @@ jobs:
           name: Checkmate-UI-Previews
           path: ui-previews/
           if-no-files-found: error
+      - name: Normalize and validate VST3 moduleinfo
+        run: |
+          python -m unittest discover -s tests -p test_moduleinfo.py -v
+          python tools/fix_vst3_moduleinfo.py build
       - name: Package VST3 and Standalone
         shell: pwsh
         run: |
